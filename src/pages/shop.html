@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCRAPPY SHOP - BUY STUFF</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .product {
+            border: 3px dotted purple;
+            padding: 10px;
+            margin: 10px;
+            display: inline-block;
+            width: 200px;
+            background: white;
+        }
+        .price {
+            color: red;
+            font-weight: bold;
+            font-size: 1.5em;
+            text-decoration: blink;
+        }
+    </style>
+</head>
+<body>
+    <marquee scrollamount="50" direction="left">+++ SALE +++ SALE +++ ALLES MUSS RAUS +++ ALLES MUSS REIN +++</marquee>
+
+    <div class="container">
+        <nav style="border: 3px double blue; padding: 10px; margin-bottom: 20px; background: #eee;">
+            <a href="../../index.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: red;">HOME</a> | 
+            <a href="games.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: green;">GAMES</a> | 
+            <a href="shop.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: purple;">SHOP (NEW!)</a> | 
+            <a href="login.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: black;">LOGIN</a>
+        </nav>
+
+        <h1>SCRAPPY SHOP</h1>
+
+        <div class="product">
+            <h3>Unsichtbarer Hut</h3>
+            <div style="height: 100px; background: transparent; border: 1px solid gray;">(Bild unsichtbar)</div>
+            <p class="price">$999.99</p>
+            <button onclick="alert('Kreditkarte abgelehnt. (Zum Glück)')">KAUFEN</button>
+        </div>
+
+        <div class="product">
+            <h3>Download RAM</h3>
+            <div style="font-size: 3em;">💾</div>
+            <p class="price">FREE*</p>
+            <small>*Abo: $50/Monat</small>
+            <button onclick="alert('Download gestartet... Virus installiert.')">DOWNLOAD</button>
+        </div>
+
+        <div class="product">
+            <h3>Bug's Futter</h3>
+            <div style="font-size: 3em;">🦴</div>
+            <p class="price">UNBEZAHLBAR</p>
+            <button onclick="alert('Wuff!')">SPENDEN</button>
+        </div>
+
+    </div>
+    <script src="../js/chaos.js"></script>
+</body>
+</html>

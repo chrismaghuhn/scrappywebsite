@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCRAPPY GAMES - TOAST SIMULATOR</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .game-card {
+            border: 5px solid green;
+            padding: 20px;
+            margin: 20px 0;
+            background: #ccffcc;
+        }
+    </style>
+</head>
+<body>
+    <marquee scrollamount="30">+++ PLAY NOW +++ DOWNLOAD NOW +++ COMPRA AHORA +++</marquee>
+
+    <div class="container">
+        <nav style="border: 3px double blue; padding: 10px; margin-bottom: 20px; background: #eee;">
+            <a href="../../index.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: red;">HOME</a> | 
+            <a href="games.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: green;">GAMES</a> | 
+            <a href="shop.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: purple;">SHOP (NEW!)</a> | 
+            <a href="login.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: black;">LOGIN</a>
+        </nav>
+
+        <h1>UNSERE "GAMES"</h1>
+
+        <div class="game-card">
+            <h2>🍞 TOAST SIMULATOR 2026</h2>
+            <p>"Das beste Spiel seit geschnittenem Brot." - <em>IGN (probably)</em></p>
+            <div style="font-size: 5em;">🍞 🔥</div>
+            <button onclick="alert('Du bist jetzt ein Toast. Glückwunsch.')">JETZT SPIELEN</button>
+        </div>
+
+        <div class="game-card" style="background: #ffcccc; border-color: red;">
+            <h2>🪨 STEIN SIMULATOR</h2>
+            <p>Erlebe die Spannung eines Steins.</p>
+            <div style="font-size: 5em;">🪨</div>
+            <button onclick="alert('Dauer: 1000 Jahre. Bitte warten...')">STARTEN</button>
+        </div>
+
+        <p><a href="../../index.html">Zurück zum Chaos</a></p>
+    </div>
+    <script src="../js/chaos.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+/* --- DER SCRAPPY STYLE GUIDE 3.0 --- */
+:root {
+  --bg-color: #ffff00;
+  --text-color: blue;
+  --border-color: red;
+}
+
+body {
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  background-color: var(--bg-color);
+  background-image: linear-gradient(
+    45deg,
+    #ffff00 25%,
+    #ffcc00 25%,
+    #ffcc00 50%,
+    #ffff00 50%,
+    #ffff00 75%,
+    #ffcc00 75%,
+    #ffcc00 100%
+  );
+  background-size: 40px 40px;
+  margin: 0;
+  padding: 20px;
+  color: var(--text-color);
+  transition: all 0.3s ease; /* Smooth transition to pain */
+}
+
+body.dark-mode {
+  filter: invert(100%);
+  background-image: linear-gradient(
+    45deg,
+    #0000ff 25%,
+    #0033ff 25%,
+    #0033ff 50%,
+    #0000ff 50%,
+    #0000ff 75%,
+    #0033ff 75%,
+    #0033ff 100%
+  );
+}
+
+.container {
+  max-width: 90%; /* Responsive! */
+  margin: 0 auto;
+  background: white;
+  border: 10px groove var(--border-color);
+  padding: 20px;
+  box-shadow: 15px 15px 0px black;
+  text-align: center;
+}
+
+/* Das Logo wackelt */
+#logo-img {
+  width: 200px;
+  max-width: 100%;
+  animation: spin 4s infinite linear;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(5deg);
+  }
+  75% {
+    transform: rotate(-5deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+h1 {
+  text-transform: uppercase;
+  text-shadow: 3px 3px 0px #00ff00;
+  font-size: clamp(2rem, 5vw, 4rem); /* Responsive Font Size! */
+  margin-top: 0;
+  word-wrap: break-word;
+}
+
+/* Das Team-Foto Rahmen */
+.hero-image {
+  width: 100%;
+  max-width: 800px;
+  border: 5px dashed blue;
+  transform: rotate(-1deg);
+  margin: 20px 0;
+  object-fit: contain;
+}
+
+.team-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* Responsive Grid! */
+}
+
+.profile {
+  border: 2px solid black;
+  padding: 10px;
+  width: 300px;
+  flex-grow: 1;
+  background: #eee;
+}
+
+.profile h3 {
+  margin: 5px 0;
+  background: black;
+  color: white;
+}
+
+button {
+  background: red;
+  color: white;
+  font-size: 1.5em;
+  font-family: "Comic Sans MS", cursive;
+  padding: 20px;
+  border: 5px outset orange;
+  cursor: pointer;
+  margin-top: 30px;
+  animation: blink 1s infinite;
+}
+
+#runaway-btn {
+  position: relative;
+  transition: all 0.1s;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+marquee {
+  background: black;
+  color: #00ff00;
+  font-family: monospace;
+  font-size: 1.5em;
+  padding: 5px;
+  margin-bottom: 20px;
+  border: 3px double red;
+}
+
+.loading-bar-container {
+  width: 100%;
+  background-color: #ddd;
+  margin-top: 20px;
+  border: 2px inset gray;
+  display: none;
+}
+
+.loading-bar {
+  width: 1%;
+  height: 30px;
+  background-color: #4caf50;
+  text-align: center;
+  line-height: 30px;
+  color: white;
+  transition: width 0.5s;
+}
+
+.counter {
+  font-family: "Courier New", Courier, monospace;
+  background: black;
+  color: red;
+  padding: 10px;
+  font-size: 2em;
+  border: 5px ridge gray;
+  display: inline-block;
+  margin-top: 20px;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>(S)crappy Mobile Games Inc. - Official Site</title>
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+
+    <marquee scrollamount="20" direction="right">⚠️ ACHTUNG: DIESE WEBSITE LÄDT... EVTL. ⚠️ +++ KAUF UNSERE APPS +++</marquee>
+
+    <div class="container">
+        <!-- Navigation -->
+        <nav style="border: 3px double blue; padding: 10px; margin-bottom: 20px; background: #eee;">
+            <a href="index.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: red;">HOME</a> | 
+            <a href="src/pages/games.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: green;">GAMES</a> | 
+            <a href="src/pages/shop.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: purple;">SHOP (NEW!)</a> | 
+            <a href="src/pages/login.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: black;">LOGIN</a>
+        </nav>
+
+        <button onclick="document.body.classList.toggle('dark-mode')">🌙 "DARK" MODE (Augenkrebs Edition)</button>
+        
+        <br><br>
+        
+        <!-- Useless Search Bar -->
+        <div style="margin-bottom: 20px; border: 2px dashed red; padding: 10px; display: inline-block;">
+            <input type="text" id="useless-search" placeholder="Suche nach Sinn..." style="font-family: 'Comic Sans MS';">
+            <button onclick="uselessSearch()" style="margin: 0; padding: 5px; font-size: 1rem;">SUCHEN</button>
+        </div>
+
+        <br>
+
+        <img src="src/assets/images/logo.jpg" id="logo-img" alt="(S)crappy Logo" onerror="this.src='https://via.placeholder.com/200x150/ff00ff/00ffff?text=LOGO+KAPUTT'">
+        
+        <h1>(S)crappy Mobile Games Inc.</h1>
+        <p><em>"Quality is barely an option."</em></p>
+
+        <div class="counter">
+            BESUCHER: <span id="visit-count">0</span>
+        </div>
+
+        <hr style="border: 2px dotted magenta;">
+
+        <h2>Unser Hauptquartier</h2>
+        <!-- Added a click handler for sound effect placeholder -->
+        <img src="src/assets/images/team.jpg" class="hero-image" onclick="alert('*BOING*')" alt="Das Team" onerror="this.src='https://via.placeholder.com/800x400/000000/ffffff?text=TEAM+BILD+FEHLT'">
+
+        <div class="team-grid">
+            <div class="profile">
+                <h3>Jonathan</h3>
+                <p>Lead Dev & Kaffeemaschine</p>
+                <small>"Es compilet, also ship es."</small>
+            </div>
+            <div class="profile">
+                <h3>BUG (CEO)</h3>
+                <p>Chief Eating Officer</p>
+                <small>"*Modem Geräusche*"</small>
+            </div>
+            <div class="profile">
+                <h3>Ludwig</h3>
+                <p>QA & Sündenbock</p>
+                <small>"Warum brennt der Server?"</small>
+            </div>
+        </div>
+
+        <div class="loading-bar-container" id="loader">
+            <div class="loading-bar" id="bar">0%</div>
+        </div>
+
+        <button id="download-btn" onclick="startFakeDownload()">DOWNLOAD GAME (FREE)</button>
+        
+        <!-- The Runaway Button -->
+        <button id="runaway-btn" onmouseover="moveButton()" onclick="alert('Wie hast du das geschafft?!')">CONTACT SUPPORT</button>
+
+        <p style="margin-top: 50px; font-size: 10px;">&copy; 1999-2026 Scrappy Inc. | <a href="#" onclick="alert('404 - Page not found (lol)')">Impressum</a></p>
+    </div>
+
+    <!-- Fake Winner Popup -->
+    <div id="fake-popup" style="display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: gold; border: 5px ridge red; padding: 20px; z-index: 9999; box-shadow: 10px 10px 5px rgba(0,0,0,0.5); text-align: center;">
+        <h2 style="color: red; animation: blink 0.5s infinite;">🎉 SIE HABEN GEWONNEN! 🎉</h2>
+        <p>Sie sind der 1.000.000ste Besucher!</p>
+        <p>Klicken Sie hier, um Ihren Preis (einen Toaster) abzuholen:</p>
+        <button onclick="alert('Virendownload gestartet... (Spaß)')">PREIS ABHOLEN</button>
+        <button onclick="document.getElementById('fake-popup').style.display='none'" style="background: gray; font-size: 0.8em; padding: 5px;">Schließen (geht vielleicht)</button>
+    </div>
+
+    <script src="src/js/chaos.js"></script>
+
+</body>
+</html>

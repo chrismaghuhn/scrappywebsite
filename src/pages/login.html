@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCRAPPY LOGIN - SECURE</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container" style="max-width: 400px; margin-top: 100px;">
+        <nav style="border: 3px double blue; padding: 10px; margin-bottom: 20px; background: #eee;">
+            <a href="../../index.html" style="margin: 0 10px; font-weight: bold; text-decoration: none; color: red;">HOME</a>
+        </nav>
+
+        <h1>LOGIN</h1>
+        <p>Bitte geben Sie Ihre Daten ein (wir speichern sie eh nicht).</p>
+
+        <form onsubmit="event.preventDefault(); alert('Passwort akzeptiert. Aber wir haben keinen Member-Bereich.');">
+            <label>Username:</label><br>
+            <input type="text" placeholder="Admin123" style="width: 100%; padding: 10px; margin-bottom: 10px;"><br>
+            
+            <label>Passwort:</label><br>
+            <input type="password" placeholder="******" style="width: 100%; padding: 10px; margin-bottom: 10px;"><br>
+
+            <button type="submit">LOGIN</button>
+        </form>
+        
+        <p><small>Passwort vergessen? Pech gehabt.</small></p>
+
+    </div>
+    <script src="../js/chaos.js"></script>
+</body>
+</html>
